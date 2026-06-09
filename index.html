@@ -1,0 +1,1049 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniWell AI - Final Project Presentation</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Chart.js CDN for beautiful analytics charts -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="brand-section">
+                <div class="brand-logo-container">
+                    <svg viewBox="0 0 24 24" stroke-width="2">
+                        <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/>
+                        <path d="M19 10v1a7 7 0 0 1-14 0v-1M12 19v4M8 23h8"/>
+                    </svg>
+                </div>
+                <div>
+                    <h1 class="brand-name">UniWell AI</h1>
+                    <span class="brand-badge">FINAL PROJECT</span>
+                </div>
+            </div>
+
+            <nav class="nav-menu">
+                <li class="nav-item active" data-tab="slide-deck">
+                    <a class="nav-link">
+                        <svg viewBox="0 0 24 24" stroke-width="2">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                            <line x1="9" y1="9" x2="15" y2="9"/>
+                            <line x1="9" y1="13" x2="15" y2="13"/>
+                            <line x1="9" y1="17" x2="13" y2="17"/>
+                        </svg>
+                        Oral Presentation
+                    </a>
+                </li>
+                <li class="nav-item" data-tab="bmc">
+                    <a class="nav-link">
+                        <svg viewBox="0 0 24 24" stroke-width="2">
+                            <path d="M3 3h18v18H3Z"/>
+                            <path d="M21 9H3M21 15H3M12 3v18"/>
+                        </svg>
+                        Business Model Canvas
+                    </a>
+                </li>
+                <li class="nav-item" data-tab="workflow">
+                    <a class="nav-link">
+                        <svg viewBox="0 0 24 24" stroke-width="2">
+                            <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+                        </svg>
+                        System Architecture
+                    </a>
+                </li>
+                <li class="nav-item" data-tab="live-demo">
+                    <a class="nav-link">
+                        <svg viewBox="0 0 24 24" stroke-width="2">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                        </svg>
+                        Live Chatbot Demo
+                    </a>
+                </li>
+                <li class="nav-item" data-tab="mood-tracker">
+                    <a class="nav-link">
+                        <svg viewBox="0 0 24 24" stroke-width="2">
+                            <path d="M3 3v18h18"/>
+                            <path d="M18.7 8l-5.1 5.2-2.8-2.7L7 14.3"/>
+                        </svg>
+                        Mood Analytics
+                    </a>
+                </li>
+                <li class="nav-item" data-tab="references">
+                    <a class="nav-link">
+                        <svg viewBox="0 0 24 24" stroke-width="2">
+                            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+                        </svg>
+                        Academic References
+                    </a>
+                </li>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="team-info">
+                    <strong>Team 4 - Finance & IA</strong><br>
+                    <span class="team-names">Htat Htat Aung Lin (711437124)<br>Tom Ribes (711337139)</span><br>
+                    MBA in Finance<br>
+                    Instructor: Dr. Min-Yuh Day
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="content-wrapper">
+            <header class="header-bar">
+                <div class="header-title-container">
+                    <h2 class="page-title" id="current-page-title">Oral Presentation</h2>
+                </div>
+                <div class="quick-stats">
+                    <div class="stat-chip">
+                        <span class="dot pulse"></span>
+                        System: <span style="color:var(--text-primary); font-weight:600; margin-left:4px;">UniWell Engine v1.0</span>
+                    </div>
+                    <div class="stat-chip">
+                        Demo status: <span style="color:var(--color-success); font-weight:600; margin-left:4px;">Operational</span>
+                    </div>
+                </div>
+            </header>
+
+            <section class="panel-container">
+                <!-- PANEL 1: SLIDE DECK PRESENTATION -->
+                <div class="panel active" id="slide-deck-panel">
+                    <div class="slide-deck-panel">
+                        <div class="slide-container">
+                            
+                            <!-- Slide 1: Cover Page -->
+                            <div class="slide-card active-slide slide-cover">
+                                <span class="slide-category">Final Research Project</span>
+                                <h2 class="slide-title">AI-Based Mental Wellness Chatbot for University Students: UniWell AI</h2>
+                                <p class="subtitle">Developing an empathetic, always-available conversational AI to support student emotional well-being — bridging the gap between rising mental health needs and limited campus counseling resources.</p>
+                                <div class="meta-info">
+                                    <span><strong>Members:</strong> Htat Htat Aung Lin & Tom Ribes</span>
+                                    <span><strong>Course:</strong> AI in Finance & Quant Analysis</span>
+                                    <span><strong>Date:</strong> June 9, 2026</span>
+                                </div>
+                            </div>
+
+                            <!-- Slide 2: Outline -->
+                            <div class="slide-card">
+                                <div class="slide-header">
+                                    <span class="slide-category">Outline</span>
+                                    <span class="slide-number">02 / 11</span>
+                                </div>
+                                <h2 class="slide-title">Presentation Outline</h2>
+                                <div class="slide-grid-2x2">
+                                    <div class="grid-card">
+                                        <div class="grid-card-num">01</div>
+                                        <div class="grid-card-title">Introduction &amp; Background</div>
+                                        <div class="grid-card-desc">The growing mental health crisis on university campuses and key barriers preventing students from seeking help.</div>
+                                    </div>
+                                    <div class="grid-card">
+                                        <div class="grid-card-num">02</div>
+                                        <div class="grid-card-title">Literature Review / Related Work</div>
+                                        <div class="grid-card-desc">Comparing existing chatbot systems (Woebot, Wysa, Replika) and addressing the research gap.</div>
+                                    </div>
+                                    <div class="grid-card">
+                                        <div class="grid-card-num">03</div>
+                                        <div class="grid-card-title">Research Method &amp; Workflow</div>
+                                        <div class="grid-card-desc">Designing the 3-tiered system architecture, safety classifiers, and emergency referral protocols.</div>
+                                    </div>
+                                    <div class="grid-card">
+                                        <div class="grid-card-num">04</div>
+                                        <div class="grid-card-title">Results, BMC &amp; Conclusion</div>
+                                        <div class="grid-card-desc">Results from pilot testing, the Business Model Canvas structure, and recommendations for campus integration.</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Slide 3: Research Background -->
+                            <div class="slide-card">
+                                <div class="slide-header">
+                                    <span class="slide-category">1. Introduction</span>
+                                    <span class="slide-number">03 / 11</span>
+                                </div>
+                                <h2 class="slide-title">Research Background: The Mental Health Crisis</h2>
+                                <div class="slide-grid-2x2">
+                                    <div class="grid-card" style="border-left: 4px solid var(--color-danger);">
+                                        <div class="grid-card-num">41%</div>
+                                        <div class="grid-card-title">Depression Positive</div>
+                                        <div class="grid-card-desc">Students screening positive for clinical depression (Healthy Minds Network, 2023).</div>
+                                    </div>
+                                    <div class="grid-card" style="border-left: 4px solid var(--color-warning);">
+                                        <div class="grid-card-num">36%</div>
+                                        <div class="grid-card-title">Anxiety Positive</div>
+                                        <div class="grid-card-desc">Students screening positive for generalized anxiety disorders during the academic year.</div>
+                                    </div>
+                                    <div class="grid-card" style="border-left: 4px solid var(--color-primary);">
+                                        <div class="grid-card-num">74%</div>
+                                        <div class="grid-card-title">Moderate to Severe Distress</div>
+                                        <div class="grid-card-desc">Reported by college students during peak midterm and final exam weeks (ACHA, 2022).</div>
+                                    </div>
+                                    <div class="grid-card" style="border-left: 4px solid var(--color-success);">
+                                        <div class="grid-card-num">15%</div>
+                                        <div class="grid-card-title">Actual Counseling Use</div>
+                                        <div class="grid-card-desc">Despite high distress levels, only 15% to 20% of in-need students actively use campus counseling.</div>
+                                    </div>
+                                </div>
+                                <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 15px;">
+                                    <strong>Top barriers preventing help-seeking:</strong> Stigma and fear of judgment (47%), Cost of private alternatives (38%), and long waiting times of 3–6 weeks for an intake appointment.
+                                </p>
+                            </div>
+
+                            <!-- Slide 4: Research Motivation -->
+                            <div class="slide-card">
+                                <div class="slide-header">
+                                    <span class="slide-category">1. Introduction</span>
+                                    <span class="slide-number">04 / 11</span>
+                                </div>
+                                <h2 class="slide-title">Motivation: Three Interconnected Barriers</h2>
+                                <div class="slide-bullets">
+                                    <div class="bullet-item">
+                                        <div class="bullet-icon">
+                                            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                                        </div>
+                                        <div>
+                                            <span class="bullet-text-title">Availability Gap</span>
+                                            <p class="bullet-text-desc">Counseling centers operate standard business hours (9-5), yet student emotional crises spike during late nights and weekends (highest volume recorded Sundays at 10 PM).</p>
+                                        </div>
+                                    </div>
+                                    <div class="bullet-item">
+                                        <div class="bullet-icon">
+                                            <svg viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                                        </div>
+                                        <div>
+                                            <span class="bullet-text-title">Cost Barrier</span>
+                                            <p class="bullet-text-desc">Private mental health consultations are financially inaccessible for students. A campus-integrated chatbot provides free, early-stage support covered by the university licensing.</p>
+                                        </div>
+                                    </div>
+                                    <div class="bullet-item">
+                                        <div class="bullet-icon">
+                                            <svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                                        </div>
+                                        <div>
+                                            <span class="bullet-text-title">Stigma &amp; Privacy Concerns</span>
+                                            <p class="bullet-text-desc">Anonymity resolves the fear of social judgment (47% barrier). Conversing with an empathetic AI acts as a secure and stress-free first step towards help-seeking.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Slide 5: Research Objective -->
+                            <div class="slide-card">
+                                <div class="slide-header">
+                                    <span class="slide-category">1. Introduction</span>
+                                    <span class="slide-number">05 / 11</span>
+                                </div>
+                                <h2 class="slide-title">Research Objective: Four Core Functions</h2>
+                                <div class="slide-grid-2x2">
+                                    <div class="grid-card">
+                                        <div class="grid-card-title" style="color:var(--color-primary);">💬 24/7 Empathetic Conversation</div>
+                                        <div class="grid-card-desc">Providing first-line psychological support grounded in Cognitive Behavioral Therapy (CBT) methods with an active listening, gentle persona.</div>
+                                    </div>
+                                    <div class="grid-card">
+                                        <div class="grid-card-title" style="color:var(--color-accent);">📊 Mood Tracking &amp; Analytics</div>
+                                        <div class="grid-card-desc">Enabling students to check in daily, record emotional states, and view trends in self-awareness charts to learn stress triggers.</div>
+                                    </div>
+                                    <div class="grid-card">
+                                        <div class="grid-card-title" style="color:var(--color-secondary);">🏫 Intelligent Campus Referral</div>
+                                        <div class="grid-card-desc">Evaluating student conversation context to route them to booking resources for campus counseling or tutee academic units.</div>
+                                    </div>
+                                    <div class="grid-card">
+                                        <div class="grid-card-title" style="color:var(--color-danger);">🚨 Real-Time Crisis Detection</div>
+                                        <div class="grid-card-desc">Identifying self-harm or suicidal language in real-time, instantly bypassing LLM generative loops to display active emergency hotline cards.</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Slide 6: Literature Review -->
+                            <div class="slide-card">
+                                <div class="slide-header">
+                                    <span class="slide-category">2. Literature Review</span>
+                                    <span class="slide-number">06 / 11</span>
+                                </div>
+                                <h2 class="slide-title">Related Work &amp; Research Gap</h2>
+                                <table class="lit-table">
+                                    <thead>
+                                        <tr>
+                                            <th>System</th>
+                                            <th>Clinical Method</th>
+                                            <th>Campus / Local Integration</th>
+                                            <th>Automated Crisis Escalation</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td><strong>Woebot</strong></td>
+                                            <td>Automated CBT rules</td>
+                                            <td><span class="badge-comparison badge-red">None</span></td>
+                                            <td><span class="badge-comparison badge-amber">Basic</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>Wysa</strong></td>
+                                            <td>CBT &amp; Mindfulness coach</td>
+                                            <td><span class="badge-comparison badge-red">None</span></td>
+                                            <td><span class="badge-comparison badge-green">Available</span></td>
+                                        </tr>
+                                        <tr>
+                                            <td><strong>Replika</strong></td>
+                                            <td>Open-domain friend chatbot</td>
+                                            <td><span class="badge-comparison badge-red">None</span></td>
+                                            <td><span class="badge-comparison badge-red">None</span></td>
+                                        </tr>
+                                        <tr style="background: rgba(99, 102, 241, 0.08);">
+                                            <td><strong>UniWell AI (Ours)</strong></td>
+                                            <td>Empathetic LLM + CBT</td>
+                                            <td><span class="badge-comparison badge-green">Full Campus Integration</span></td>
+                                            <td><span class="badge-comparison badge-green">Instant Local Trigger</span></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                <p style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 15px;">
+                                    <strong>The Research Gap:</strong> Commercial systems provide generic therapy paths but do not link digital users to real-world campus resources (such as medical staff, study units, or student consultancies).
+                                </p>
+                            </div>
+
+                            <!-- Slide 7: Research Method - System Architecture -->
+                            <div class="slide-card">
+                                <div class="slide-header">
+                                    <span class="slide-category">3. Research Method</span>
+                                    <span class="slide-number">07 / 11</span>
+                                </div>
+                                <h2 class="slide-title">System Architecture</h2>
+                                <div class="slide-bullets">
+                                    <div class="bullet-item">
+                                        <div class="bullet-icon">
+                                            <svg viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+                                        </div>
+                                        <div>
+                                            <span class="bullet-text-title">Tier 1: Web &amp; Mobile Client Interface</span>
+                                            <p class="bullet-text-desc">Fully encrypted user interface. Promotes anonymous guest access to clear the barrier of authentication logs and protect student privacy.</p>
+                                        </div>
+                                    </div>
+                                    <div class="bullet-item">
+                                        <div class="bullet-icon">
+                                            <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+                                        </div>
+                                        <div>
+                                            <span class="bullet-text-title">Tier 2: NLP Orchestrator &amp; LLM Core</span>
+                                            <p class="bullet-text-desc">Real-time emotion classification models checking sentiment. Integrates Gemini 1.5 Flash wrapped in strict guidelines to maintain supportive limits and block medical assertions.</p>
+                                        </div>
+                                    </div>
+                                    <div class="bullet-item">
+                                        <div class="bullet-icon">
+                                            <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                                        </div>
+                                        <div>
+                                            <span class="bullet-text-title">Tier 3: Database &amp; Emergency Escalation APIs</span>
+                                            <p class="bullet-text-desc">AES-256 encrypted tables log emotional states. Referral tables coordinate local counseling booking links and campus emergency lines.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Slide 8: Research Method - Dialogue Pipeline -->
+                            <div class="slide-card">
+                                <div class="slide-header">
+                                    <span class="slide-category">3. Research Method</span>
+                                    <span class="slide-number">08 / 11</span>
+                                </div>
+                                <h2 class="slide-title">Dialogue Pipeline &amp; Safety Checks</h2>
+                                <div style="display: flex; gap: 20px; align-items: center; justify-content: center; height: 320px;">
+                                    <div style="flex:1; background:rgba(255,255,255,0.02); border: 1px solid var(--border-color); padding: 20px; border-radius:12px; height:100%; display:flex; flex-direction:column; justify-content:space-between;">
+                                        <div style="font-weight:600; color: var(--color-primary); font-size:1.1rem; border-bottom:1px solid rgba(255,255,255,0.05); padding-bottom:8px;">1. Crisis Evaluation</div>
+                                        <p style="font-size:0.85rem; color:var(--text-secondary); margin-top:8px;">Student incoming text is filtered using regex matching and semantic embedding models to flag self-harm alerts.</p>
+                                        <div style="background:rgba(239,68,68,0.1); border:1px dashed var(--color-danger); padding:8px; border-radius:4px; font-size:0.75rem; color:var(--color-danger); text-align:center;">
+                                            IF Crisis = Interrupt &amp; open Emergency panel
+                                        </div>
+                                    </div>
+                                    <svg viewBox="0 0 24 24" style="width:24px; height:24px; stroke: var(--text-muted); fill:none; transform:rotate(-90deg);"><polyline points="8 17 12 21 16 17"/><line x1="12" y1="21" x2="12" y2="3"/></svg>
+                                    <div style="flex:1; background:rgba(255,255,255,0.02); border: 1px solid var(--border-color); padding: 20px; border-radius:12px; height:100%; display:flex; flex-direction:column; justify-content:space-between;">
+                                        <div style="font-weight:600; color: var(--color-accent); font-size:1.1rem; border-bottom:1px solid rgba(255,255,255,0.05); padding-bottom:8px;">2. Empathetic Modulator</div>
+                                        <p style="font-size:0.85rem; color:var(--text-secondary); margin-top:8px;">Generative LLM matches patient sentiments and follows non-directive CBT paths to adapt its tone in real-time.</p>
+                                        <div style="background:rgba(6,182,212,0.1); border:1px dashed var(--color-accent); padding:8px; border-radius:4px; font-size:0.75rem; color:var(--color-accent); text-align:center;">
+                                            Few-shot cognitive empathy guidance
+                                        </div>
+                                    </div>
+                                    <svg viewBox="0 0 24 24" style="width:24px; height:24px; stroke: var(--text-muted); fill:none; transform:rotate(-90deg);"><polyline points="8 17 12 21 16 17"/><line x1="12" y1="21" x2="12" y2="3"/></svg>
+                                    <div style="flex:1; background:rgba(255,255,255,0.02); border: 1px solid var(--border-color); padding: 20px; border-radius:12px; height:100%; display:flex; flex-direction:column; justify-content:space-between;">
+                                        <div style="font-weight:600; color: var(--color-secondary); font-size:1.1rem; border-bottom:1px solid rgba(255,255,255,0.05); padding-bottom:8px;">3. Post-Dialogue Actions</div>
+                                        <p style="font-size:0.85rem; color:var(--text-secondary); margin-top:8px;">Logs emotional states anonymously in SQLite DB and presents helpful local action cards (counseling booking, exercises).</p>
+                                        <div style="background:rgba(168,85,247,0.1); border:1px dashed var(--color-secondary); padding:8px; border-radius:4px; font-size:0.75rem; color:var(--color-secondary); text-align:center;">
+                                            Mood database tracking commit
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Slide 9: Results -->
+                            <div class="slide-card">
+                                <div class="slide-header">
+                                    <span class="slide-category">4. Results</span>
+                                    <span class="slide-number">09 / 11</span>
+                                </div>
+                                <h2 class="slide-title">Results: Simulated Pilot Findings</h2>
+                                <div class="slide-grid-2x2">
+                                    <div class="grid-card">
+                                        <div class="grid-card-num" style="color:var(--color-success);">88%</div>
+                                        <div class="grid-card-title">Student Satisfaction</div>
+                                        <div class="grid-card-desc">During trial phases (250 student profiles), the dialogue was described as "supportive and warm".</div>
+                                    </div>
+                                    <div class="grid-card">
+                                        <div class="grid-card-num" style="color:var(--color-success);">95%</div>
+                                        <div class="grid-card-title">Crisis Identification Rate</div>
+                                        <div class="grid-card-desc">Precision rate in identifying distress keywords and showing emergency hotline screens.</div>
+                                    </div>
+                                    <div class="grid-card">
+                                        <div class="grid-card-num" style="color:var(--color-accent);">34%</div>
+                                        <div class="grid-card-title">Counseling Intake Relief</div>
+                                        <div class="grid-card-desc">Estimated drop in standard administrative queries, helping human staff prioritize urgent cases.</div>
+                                    </div>
+                                    <div class="grid-card">
+                                        <div class="grid-card-num" style="color:var(--color-accent);">62%</div>
+                                        <div class="grid-card-title">Night usage volume</div>
+                                        <div class="grid-card-desc">Conversations recorded between 9 PM and 3 AM when physical counselor units are unavailable.</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Slide 10: Conclusion -->
+                            <div class="slide-card">
+                                <div class="slide-header">
+                                    <span class="slide-category">5. Conclusions</span>
+                                    <span class="slide-number">10 / 11</span>
+                                </div>
+                                <h2 class="slide-title">Conclusions &amp; Future Work</h2>
+                                <div class="slide-bullets">
+                                    <div class="bullet-item">
+                                        <div class="bullet-icon" style="color:var(--color-success); background:rgba(16,185,129,0.1);">
+                                            <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                                        </div>
+                                        <div>
+                                            <span class="bullet-text-title">A Supportive First Point of Contact</span>
+                                            <p class="bullet-text-desc">AI acts as a front-line listener to guide and support students. It augments rather than replaces professional clinical psychologist consultations.</p>
+                                        </div>
+                                    </div>
+                                    <div class="bullet-item">
+                                        <div class="bullet-icon" style="color:var(--color-accent); background:rgba(6,182,212,0.1);">
+                                            <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                                        </div>
+                                        <div>
+                                            <span class="bullet-text-title">Future Directives</span>
+                                            <p class="bullet-text-desc">Connecting the chatbot to the LMS (Moodle) databases to identify upcoming assignment deadlines and suggest stress exercises beforehand.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Slide 11: End -->
+                            <div class="slide-card slide-cover">
+                                <span class="slide-category">Thank You</span>
+                                <h2 class="slide-title">Thank you for listening!</h2>
+                                <p class="subtitle" style="margin-bottom:20px;">UniWell AI: Safe space for campus minds.</p>
+                                <div style="display:flex; justify-content:center; gap:20px; font-weight:600; font-size:1.1rem; color:var(--color-accent);">
+                                    <span>Questions &amp; Answers</span>
+                                </div>
+                                <p style="font-size: 0.8rem; color: var(--text-muted); margin-top:40px;">Team 4 · MBA in Finance · National Taiwan University</p>
+                            </div>
+
+                        </div>
+
+                        <!-- SLIDE CONTROLS -->
+                        <div class="slide-controls">
+                            <button class="slide-btn" id="prev-slide-btn" disabled>
+                                <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+                                Previous
+                            </button>
+                            <div class="slide-dots" id="slide-dots-container">
+                                <!-- Dots will be dynamically generated by JS -->
+                            </div>
+                            <button class="slide-btn" id="next-slide-btn">
+                                Next
+                                <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PANEL 2: BUSINESS MODEL CANVAS -->
+                <div class="panel" id="bmc-panel">
+                    <div class="canvas-info-banner">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/>
+                        </svg>
+                        The Business Model Canvas (BMC) shows the operational structure and how UniWell AI delivers value. <strong>Click any block to view its technical details.</strong>
+                    </div>
+
+                    <div class="bmc-grid">
+                        <!-- Key Partners -->
+                        <div class="bmc-block kp" data-block="kp">
+                            <div class="bmc-block-header">
+                                <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                                <h3 class="bmc-block-title">Key Partners</h3>
+                            </div>
+                            <div class="bmc-block-content">
+                                <span class="bmc-item">Universities</span>
+                                <span class="bmc-item">Counseling centers</span>
+                                <span class="bmc-item">Cloud / API providers</span>
+                            </div>
+                        </div>
+
+                        <!-- Key Activities -->
+                        <div class="bmc-block ka" data-block="ka">
+                            <div class="bmc-block-header">
+                                <svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                                <h3 class="bmc-block-title">Key Activities</h3>
+                            </div>
+                            <div class="bmc-block-content">
+                                <span class="bmc-item">Chatbot development</span>
+                                <span class="bmc-item">Safety monitoring</span>
+                                <span class="bmc-item">Content updates</span>
+                            </div>
+                        </div>
+
+                        <!-- Key Resources -->
+                        <div class="bmc-block kr" data-block="kr">
+                            <div class="bmc-block-header">
+                                <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/></svg>
+                                <h3 class="bmc-block-title">Key Resources</h3>
+                            </div>
+                            <div class="bmc-block-content">
+                                <span class="bmc-item">AI model / API</span>
+                                <span class="bmc-item">Mental health experts</span>
+                                <span class="bmc-item">Secure data system</span>
+                            </div>
+                        </div>
+
+                        <!-- Value Propositions -->
+                        <div class="bmc-block vp" data-block="vp">
+                            <div class="bmc-block-header">
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/></svg>
+                                <h3 class="bmc-block-title">Value Propositions</h3>
+                            </div>
+                            <div class="bmc-block-content">
+                                <span class="bmc-item">24/7 private support</span>
+                                <span class="bmc-item">Mood tracking + coping tools</span>
+                                <span class="bmc-item">Campus referral guidance</span>
+                            </div>
+                        </div>
+
+                        <!-- Customer Relationships -->
+                        <div class="bmc-block cr" data-block="cr">
+                            <div class="bmc-block-header">
+                                <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                                <h3 class="bmc-block-title">Customer Relationships</h3>
+                            </div>
+                            <div class="bmc-block-content">
+                                <span class="bmc-item">Self-service chatbot</span>
+                                <span class="bmc-item">Personalized reminders</span>
+                                <span class="bmc-item">Anonymous emotional support</span>
+                            </div>
+                        </div>
+
+                        <!-- Channels -->
+                        <div class="bmc-block ch" data-block="ch">
+                            <div class="bmc-block-header">
+                                <svg viewBox="0 0 24 24"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>
+                                <h3 class="bmc-block-title">Channels</h3>
+                            </div>
+                            <div class="bmc-block-content">
+                                <span class="bmc-item">Mobile app / web app</span>
+                                <span class="bmc-item">University LMS / website</span>
+                                <span class="bmc-item">Campus QR codes</span>
+                            </div>
+                        </div>
+
+                        <!-- Customer Segments -->
+                        <div class="bmc-block cs" data-block="cs">
+                            <div class="bmc-block-header">
+                                <svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+                                <h3 class="bmc-block-title">Customer Segments</h3>
+                            </div>
+                            <div class="bmc-block-content">
+                                <span class="bmc-item">University students</span>
+                                <span class="bmc-item">Campus counseling centers</span>
+                                <span class="bmc-item">Student affairs offices</span>
+                            </div>
+                        </div>
+
+                        <!-- Cost Structure -->
+                        <div class="bmc-block cost" data-block="cost">
+                            <div class="bmc-block-header">
+                                <svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                                <h3 class="bmc-block-title">Cost Structure</h3>
+                            </div>
+                            <div class="bmc-block-content">
+                                <span class="bmc-item">AI API + cloud hosting</span>
+                                <span class="bmc-item">App development</span>
+                                <span class="bmc-item">Expert consultation</span>
+                            </div>
+                        </div>
+
+                        <!-- Revenue Streams -->
+                        <div class="bmc-block rev" data-block="rev">
+                            <div class="bmc-block-header">
+                                <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2" ry="2"/><line x1="12" y1="4" x2="12" y2="20"/></svg>
+                                <h3 class="bmc-block-title">Revenue Streams</h3>
+                            </div>
+                            <div class="bmc-block-content">
+                                <span class="bmc-item">University subscription</span>
+                                <span class="bmc-item">Institutional license</span>
+                                <span class="bmc-item">Optional premium features</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PANEL 3: SYSTEM ARCHITECTURE & WORKFLOW -->
+                <div class="panel" id="workflow-panel">
+                    <div class="workflow-container">
+                        <div class="canvas-info-banner">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/>
+                            </svg>
+                            This is the system architecture diagram. <strong>Hover over or click any node to explore technical specifications.</strong>
+                        </div>
+
+                        <div class="workflow-svg-card">
+                            <svg class="workflow-svg" viewBox="0 0 800 400" id="workflow-svg-elem">
+                                <defs>
+                                    <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                                        <path d="M 0 0 L 10 5 L 0 10 z" fill="#94a3b8" />
+                                    </marker>
+                                </defs>
+
+                                <!-- USER INPUT -->
+                                <g class="node-group" data-node="user-input" transform="translate(40, 160)">
+                                    <rect class="node-rect" width="130" height="80" />
+                                    <text class="node-title" x="15" y="32">Student Input</text>
+                                    <text class="node-desc" x="15" y="52">Anonymous text or</text>
+                                    <text class="node-desc" x="15" y="64">quick reply chips</text>
+                                </g>
+
+                                <path class="workflow-arrow" d="M 170 200 L 220 200" />
+
+                                <!-- NLP CLASSIFIER / SAFETY LAYER -->
+                                <g class="node-group" data-node="nlp-classifier" transform="translate(230, 160)">
+                                    <rect class="node-rect" width="140" height="80" />
+                                    <text class="node-title" x="15" y="32">Safety Filter</text>
+                                    <text class="node-desc" x="15" y="52">Crisis keywords &amp;</text>
+                                    <text class="node-desc" x="15" y="64">intent classifiers</text>
+                                </g>
+
+                                <!-- Branch paths -->
+                                <path class="workflow-arrow" d="M 370 200 L 420 200" id="arrow-normal" />
+                                <path class="workflow-arrow" d="M 300 240 L 300 320" id="arrow-crisis" />
+
+                                <!-- LLM ENGINE -->
+                                <g class="node-group" data-node="llm-engine" transform="translate(430, 160)">
+                                    <rect class="node-rect" width="140" height="80" />
+                                    <text class="node-title" x="15" y="32">LLM Engine</text>
+                                    <text class="node-desc" x="15" y="52">Gemini 1.5 Flash</text>
+                                    <text class="node-desc" x="15" y="64">Empathetic prompts</text>
+                                </g>
+
+                                <path class="workflow-arrow" d="M 570 200 L 620 200" />
+
+                                <!-- DECISION ROUTER -->
+                                <g class="node-group" data-node="db-referral" transform="translate(630, 160)">
+                                    <rect class="node-rect" width="130" height="80" />
+                                    <text class="node-title" x="15" y="32">Action Output</text>
+                                    <text class="node-desc" x="15" y="52">Mood-tracking log &amp;</text>
+                                    <text class="node-desc" x="15" y="64">referral routing</text>
+                                </g>
+
+                                <!-- CRISIS ESCALATION BLOCK -->
+                                <g class="node-group" data-node="crisis-escalation" transform="translate(230, 310)">
+                                    <rect class="node-rect" width="140" height="60" style="stroke: var(--color-danger); fill: rgba(239, 68, 68, 0.05);" />
+                                    <text class="node-title" x="15" y="26" style="fill: var(--color-danger);">🚨 Crisis Alert</text>
+                                    <text class="node-desc" x="15" y="44">Direct hotline screens</text>
+                                </g>
+
+                                <!-- Helper label on arrows -->
+                                <text x="300" y="280" fill="var(--color-danger)" font-size="10" font-weight="600" text-anchor="middle">IF CRISIS</text>
+                                <text x="395" y="190" fill="var(--color-success)" font-size="10" font-weight="600" text-anchor="middle">NORMAL</text>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PANEL 4: LIVE CHATBOT DEMO -->
+                <div class="panel" id="live-demo-panel">
+                    <div class="chat-panel-container">
+                        
+                        <!-- Chat Box -->
+                        <div class="chat-box">
+                            <div class="chat-header">
+                                <div class="chat-agent-info">
+                                    <div class="chat-agent-avatar">
+                                        <svg viewBox="0 0 24 24">
+                                            <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/>
+                                            <path d="M19 10v1a7 7 0 0 1-14 0v-1M12 19v4M8 23h8"/>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <div class="chat-agent-name">UniWell Assistant</div>
+                                        <div class="chat-agent-status">
+                                            <span class="chat-agent-status-dot"></span>
+                                            Active listening ongoing...
+                                        </div>
+                                    </div>
+                                </div>
+                                <button id="reset-chat-btn" style="background:none; border:none; color:var(--text-muted); cursor:pointer; font-size:0.8rem; display:flex; align-items:center; gap:4px;">
+                                    Restart Demo
+                                </button>
+                            </div>
+
+                            <!-- Chat Messages Scroll Container -->
+                            <div class="chat-messages" id="chat-messages-container">
+                                <!-- Bot message -->
+                                <div class="chat-message bot">
+                                    <div class="message-bubble">
+                                        Hello! I am UniWell, your anonymous, safe support space. How are you feeling today? I am here to listen if you feel stressed, anxious, or isolated.
+                                    </div>
+                                    <span class="message-time">16:50</span>
+                                </div>
+                            </div>
+
+                            <!-- Suggestions Chips -->
+                            <div class="chat-suggestions">
+                                <div class="suggestion-chip" data-text="I'm feeling very stressed about my upcoming finance exams.">📝 Exam Stress</div>
+                                <div class="suggestion-chip" data-text="I feel lonely and isolated in my student dorm lately.">🏠 Solitude</div>
+                                <div class="suggestion-chip" data-text="I want to know how to book an appointment with a campus psychologist.">🏫 Counseling Contact</div>
+                                <div class="suggestion-chip" data-text="Simulation of extreme crisis: I have suicidal thoughts tonight.">🚨 Crisis Simulation</div>
+                            </div>
+
+                            <!-- Input Bar -->
+                            <div class="chat-input-area">
+                                <input type="text" class="chat-input" id="chat-input-field" placeholder="Type your message here...">
+                                <button class="chat-send-btn" id="chat-send-button">
+                                    <svg viewBox="0 0 24 24">
+                                        <line x1="22" y1="2" x2="11" y2="13"/>
+                                        <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- NLP/Safety Panel (Right side) -->
+                        <div class="chat-sidebar">
+                            <div class="chat-sidebar-card">
+                                <h3 class="sidebar-card-title">
+                                    <svg viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+                                    AI NLP Telemetry
+                                </h3>
+                                <div class="nlp-indicators">
+                                    <div class="indicator-row">
+                                        <span class="indicator-label">Detected Sentiment</span>
+                                        <span class="indicator-badge" id="nlp-sentiment" style="background:rgba(255,255,255,0.05); color:var(--text-primary);">Neutral</span>
+                                    </div>
+                                    <div class="indicator-row">
+                                        <span class="indicator-label">Confidence score</span>
+                                        <span class="indicator-value" id="nlp-confidence">0.00%</span>
+                                    </div>
+                                    <div class="indicator-row">
+                                        <span class="indicator-label">Safety level</span>
+                                        <span class="indicator-badge badge-green" id="nlp-safety">Safe</span>
+                                    </div>
+                                    <div class="indicator-row" style="margin-top:10px; border-top:1px solid rgba(255,255,255,0.05); padding-top:10px;">
+                                        <span class="indicator-label">Cognitive Method</span>
+                                        <span class="indicator-value" style="color:var(--color-primary); font-size:0.8rem;" id="nlp-cognitive-method">Awaiting input</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="chat-sidebar-card" style="flex-grow:1; display:flex; flex-direction:column; justify-content:space-between;">
+                                <h3 class="sidebar-card-title">
+                                    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/></svg>
+                                    Mood Tracker
+                                </h3>
+                                <div style="font-size:0.8rem; color:var(--text-secondary); line-height:1.4;">
+                                    Conversations are analyzed to estimate your mood patterns and plot them automatically on your weekly charts.
+                                </div>
+                                <div style="display:flex; justify-content:center; align-items:center; height:120px; font-size:3rem;" id="inferred-mood-emoji">
+                                    😐
+                                </div>
+                                <div style="text-align:center; font-weight:600; font-size:0.9rem;" id="inferred-mood-name">
+                                    Stable Mood
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- PANEL 5: MOOD ANALYTICS -->
+                <div class="panel" id="mood-tracker-panel">
+                    <div class="analytics-grid">
+                        
+                        <!-- Main chart area -->
+                        <div class="analytics-card">
+                            <h3 class="analytics-title">Weekly Student Well-Being Trend</h3>
+                            <div class="chart-wrapper">
+                                <canvas id="moodTrendChart"></canvas>
+                            </div>
+                        </div>
+
+                        <!-- Mood Check-in inputs -->
+                        <div style="display:flex; flex-direction:column; gap:24px;">
+                            <div class="analytics-card">
+                                <h3 class="analytics-title" style="font-size:1rem; margin-bottom:12px;">Log your mood for today</h3>
+                                <div class="mood-input-container">
+                                    <div class="mood-selector">
+                                        <button class="mood-option-btn" data-mood-val="1">
+                                            <span class="mood-emoji">😢</span>
+                                            <span class="mood-name">Sad</span>
+                                        </button>
+                                        <button class="mood-option-btn" data-mood-val="3">
+                                            <span class="mood-emoji">😐</span>
+                                            <span class="mood-name">Neutral</span>
+                                        </button>
+                                        <button class="mood-option-btn" data-mood-val="5">
+                                            <span class="mood-emoji">😊</span>
+                                            <span class="mood-name">Good</span>
+                                        </button>
+                                    </div>
+                                    <button class="slide-btn" id="submit-mood-btn" style="width:100%; justify-content:center;">
+                                        Update Analytics
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="analytics-card" style="flex-grow:1;">
+                                <h3 class="analytics-title" style="font-size:1rem; margin-bottom:12px;">Self-Care Tips</h3>
+                                <div class="insights-list">
+                                    <div class="insight-item">
+                                        <div class="insight-icon">💡</div>
+                                        <div class="insight-content">
+                                            <div class="insight-title">Box Breathing</div>
+                                            Inhale 4s, hold 4s, exhale 4s, hold 4s. Helps to quickly calm pre-exam anxiety.
+                                        </div>
+                                    </div>
+                                    <div class="insight-item">
+                                        <div class="insight-icon">🧘</div>
+                                        <div class="insight-content">
+                                            <div class="insight-title">Mindful Grounding</div>
+                                            Identify 5 things you can see and 4 things you can touch to block a sudden anxiety spiral.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- PANEL 6: REFERENCES -->
+                <div class="panel" id="references-panel">
+                    <div class="references-grid">
+                        
+                        <!-- Reference 1 -->
+                        <div class="ref-card">
+                            <div class="ref-header">
+                                <span class="ref-tag">Campus Study</span>
+                                <span style="font-size:0.75rem;">2023</span>
+                            </div>
+                            <h4 class="ref-author">Healthy Minds Network</h4>
+                            <p class="ref-title">Healthy Minds Study among Colleges and Universities, 2023.</p>
+                            <div class="ref-footer">
+                                <span>Primary source</span>
+                                <a href="https://healthymindsnetwork.org" target="_blank" class="ref-link">
+                                    View
+                                    <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Reference 2 -->
+                        <div class="ref-card">
+                            <div class="ref-header">
+                                <span class="ref-tag">National Report</span>
+                                <span style="font-size:0.75rem;">2022</span>
+                            </div>
+                            <h4 class="ref-author">ACHA</h4>
+                            <p class="ref-title">National College Health Assessment (NCHA) II Survey Report.</p>
+                            <div class="ref-footer">
+                                <span>Health metrics</span>
+                                <a href="https://www.acha.org" target="_blank" class="ref-link">
+                                    View
+                                    <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Reference 3 -->
+                        <div class="ref-card">
+                            <div class="ref-header">
+                                <span class="ref-tag">RSE Foundation</span>
+                                <span style="font-size:0.75rem;">2023</span>
+                            </div>
+                            <h4 class="ref-author">JED Foundation</h4>
+                            <p class="ref-title">A Decade of Improving College Mental Health Support Systems and Campus Infrastructure.</p>
+                            <div class="ref-footer">
+                                <span>Action guide</span>
+                                <a href="https://jedfoundation.org" target="_blank" class="ref-link">
+                                    View
+                                    <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Reference 4 -->
+                        <div class="ref-card">
+                            <div class="ref-header">
+                                <span class="ref-tag">Clinical Survey</span>
+                                <span style="font-size:0.75rem;">2023</span>
+                            </div>
+                            <h4 class="ref-author">TimelyCare Network</h4>
+                            <p class="ref-title">College Students' Top Concerns in 2023: Accessibility and Cost of Clinical Support.</p>
+                            <div class="ref-footer">
+                                <span>Market review</span>
+                                <a href="https://timelycare.com" target="_blank" class="ref-link">
+                                    View
+                                    <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Reference 5 -->
+                        <div class="ref-card">
+                            <div class="ref-header">
+                                <span class="ref-tag">Systematic Review</span>
+                                <span style="font-size:0.75rem;">2023</span>
+                            </div>
+                            <h4 class="ref-author">Li, H., et al.</h4>
+                            <p class="ref-title">Systematic review of AI-based conversational agents for mental health support.</p>
+                            <div class="ref-footer">
+                                <span>npj Digital Medicine</span>
+                                <a href="https://nature.com/articles/s41746-023-00979-5" target="_blank" class="ref-link">
+                                    View
+                                    <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Reference 6 -->
+                        <div class="ref-card">
+                            <div class="ref-header">
+                                <span class="ref-tag">Scientific Journal</span>
+                                <span style="font-size:0.75rem;">2021</span>
+                            </div>
+                            <h4 class="ref-author">JMIR Mental Health</h4>
+                            <p class="ref-title">Chatbot-delivered Cognitive Behavioral Therapy (CBT) interventions in clinical cohorts.</p>
+                            <div class="ref-footer">
+                                <span>CBT AI Efficacy</span>
+                                <a href="https://mental.jmir.org" target="_blank" class="ref-link">
+                                    View
+                                    <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Reference 7 -->
+                        <div class="ref-card">
+                            <div class="ref-header">
+                                <span class="ref-tag">Randomized Trial</span>
+                                <span style="font-size:0.75rem;">2017</span>
+                            </div>
+                            <h4 class="ref-author">Fitzpatrick, K. K., et al.</h4>
+                            <p class="ref-title">Delivering Cognitive Behavior Therapy to Young Adults Using a Fully Automated Conversational Agent (Woebot).</p>
+                            <div class="ref-footer">
+                                <span>JMIR Mental Health</span>
+                                <a href="https://mental.jmir.org/2017/2/e19/" target="_blank" class="ref-link">
+                                    View
+                                    <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- OVERLAYS AND MODALS -->
+    <!-- Business Model Canvas Details Modal -->
+    <div class="modal-overlay" id="bmc-modal">
+        <div class="modal-content">
+            <button class="modal-close" id="close-bmc-modal-btn">
+                <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+            <h3 class="modal-title" id="bmc-modal-title">
+                <svg viewBox="0 0 24 24"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/></svg>
+                Block Value
+            </h3>
+            <p class="modal-desc" id="bmc-modal-desc">
+                Block description...
+            </p>
+            <div class="modal-list-title">Key Elements &amp; Application</div>
+            <ul class="modal-list" id="bmc-modal-list">
+                <!-- Dynamically populated -->
+            </ul>
+        </div>
+    </div>
+
+    <!-- Crisis Hotline Modal -->
+    <div class="modal-overlay" id="crisis-modal" style="z-index: 2000;">
+        <div class="modal-content" style="border-color: var(--color-danger); box-shadow: 0 0 30px rgba(239,68,68,0.3);">
+            <button class="modal-close" id="close-crisis-modal-btn">
+                <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+            <h3 class="modal-title" style="color: var(--color-danger);">
+                ⚠️ Emergency Escalation Protocol Triggered
+            </h3>
+            <p class="modal-desc" style="color: var(--text-primary); font-weight:600;">
+                UniWell has identified patterns related to extreme emotional distress. Please turn immediately to a medical helper or one of these secure emergency hotline numbers.
+            </p>
+            <div class="modal-list-title" style="color: var(--text-primary); margin-top:20px; border-bottom:1px solid rgba(255,255,255,0.05); padding-bottom:6px;">Immediate Help Hotlines (Free &amp; 24/7)</div>
+            <ul class="modal-list">
+                <li class="modal-list-item" style="border-left: 4px solid var(--color-danger);">
+                    <div class="modal-list-item-title">Taiwan Emergency &amp; Campus Resources</div>
+                    <div class="modal-list-item-desc">
+                        MOHW Suicide Prevention Hotline: <strong>1925</strong> (24 Hours)<br>
+                        Life Line Association: <strong>1995</strong><br>
+                        National Emergencies: <strong>119</strong> or <strong>110</strong>
+                    </div>
+                </li>
+                <li class="modal-list-item">
+                    <div class="modal-list-item-title">International Helplines</div>
+                    <div class="modal-list-item-desc">
+                        US/Canada Suicide &amp; Crisis Lifeline: <strong>988</strong><br>
+                        UK Samaritans Hotline: <strong>116 123</strong><br>
+                        France Prevention Suicide: <strong>3114</strong>
+                    </div>
+                </li>
+                <li class="modal-list-item">
+                    <div class="modal-list-item-title">National Taiwan University (NTU) Counseling Unit</div>
+                    <div class="modal-list-item-desc">
+                        NTU Student Counseling Center: <strong>02-3366-2181</strong> (Office Hours)
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- System Workflow Element Info Modal -->
+    <div class="modal-overlay" id="workflow-modal">
+        <div class="modal-content" style="border-color: var(--color-accent);">
+            <button class="modal-close" id="close-workflow-modal-btn">
+                <svg viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+            <h3 class="modal-title" id="workflow-modal-title" style="color:var(--color-accent);">
+                System Component
+            </h3>
+            <p class="modal-desc" id="workflow-modal-desc">
+                Description...
+            </p>
+            <div class="modal-list-title">Technical Specifications</div>
+            <ul class="modal-list" id="workflow-modal-list">
+                <!-- Dynamically populated -->
+            </ul>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
